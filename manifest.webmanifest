@@ -1,0 +1,1 @@
+{"name": "Ghost Courier // MULE", "short_name": "GhostCourier", "description": "Audio-first cyber-noir GPS cycling thriller", "id": "./", "start_url": "./", "display": "standalone", "orientation": "portrait", "background_color": "#0B0E14", "theme_color": "#0B0E14", "icons": [{"src": "./ghost-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
